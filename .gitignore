@@ -1,0 +1,12 @@
+# Learner-generated outputs
+alan-turing.png
+summary.md
+*.png
+
+# Local MCP config — created by you when installing Playwright MCP
+# (this is per-machine; not coursework to share)
+.mcp.json
+
+# Playwright cache and browser downloads
+.cache/
+ms-playwright/
